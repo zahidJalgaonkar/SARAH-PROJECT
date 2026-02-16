@@ -1,0 +1,8 @@
+
+{
+  "name": "Sarah - AI English Coach",
+  "description": "A production-ready spoken English learning app featuring Sarah, a supportive AI tutor. Learn through voice-first interaction with 55 levels of progressive difficulty, real-time feedback, and a clean, minimal interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
